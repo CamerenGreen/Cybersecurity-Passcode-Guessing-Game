@@ -1,0 +1,27 @@
+# Build output
+out/
+*.class
+
+# Java
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# OneDrive temp
+~*
